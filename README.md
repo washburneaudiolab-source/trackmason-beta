@@ -1,4 +1,4 @@
-# TrackMason AI (beta)
+# TrackMason AI
 
 **By Washburne Audio Labs.** TrackMason AI helps musicians finish songs: start
 from a riff, a recording or a whole multitrack, and every tool works on that
@@ -9,14 +9,14 @@ Everything runs on your own computer. Your songs and lyrics are never uploaded.
 
 Pricing, the 30-day free trial, help and our terms: **[washburneaudiolabs.com](https://washburneaudiolabs.com)**
 
-## Download version 0.9.22
+## Download version 0.9.23
 
 **[Go to the downloads](https://github.com/washburneaudiolab-source/trackmason-beta/releases/latest)** and pick:
 
 | Computer | File |
 |----------|------|
-| Windows 10 (22H2) or 11, 64-bit | `TrackMasonAI-Setup-0.9.22.exe` |
-| Mac with Apple Silicon (M1 or newer), macOS 12.3 or newer | `TrackMasonAI-0.9.22-arm64.dmg` |
+| Windows 10 (22H2) or 11, 64-bit | `TrackMasonAI-Setup-0.9.23.exe` |
+| Mac with Apple Silicon (M1 or newer), macOS 12.3 or newer | `TrackMasonAI-0.9.23-arm64.dmg` |
 
 You need about 15 GB of free space; most of it is the AI songwriter, which
 TrackMason downloads and sets up for you.
@@ -34,17 +34,16 @@ TrackMason downloads and sets up for you.
 ## Installing on a Mac
 
 1. Open the downloaded `.dmg` and drag **TrackMason AI** into **Applications**.
-2. Open it from Applications. macOS says it can't verify the app (this beta isn't
+2. Open it from Applications. macOS says it can't verify the app (this version isn't
    notarized yet): click **Done**, then go to **System Settings > Privacy &
    Security**, scroll down and click **Open Anyway**.
 3. If asked, allow access to your **Documents** folder (your songs are kept in
    Documents > TrackMason AI). TrackMason then sets up the AI songwriter by itself.
 
-## What's new in 0.9.22
+## What's new in 0.9.23
 
-- Chords change right on time: every chord used to start a few hundredths of a second late, so chord detection is a little more accurate on every kind of song.
-- Fewer false key changes: jazz turns and borrowed chords in the middle of a song are no longer reported as key changes, while a last chorus or tag up a step still is.
-- Your songs are checked again once, so their chords and keys pick up these fixes.
+- Better chord detection: the chord model was retrained on hundreds more songs, including soul, jazz and gospel with singing, so more chords come out right, especially in songs with a vocal.
+- Your songs are checked again once, so their chords pick up the new model.
 
 ## Problems or ideas?
 
@@ -52,4 +51,4 @@ Use **Report a problem** at the bottom of TrackMason's sidebar. It saves a repor
 file (with your description and the app's logs, never your songs); email it to
 **washburneaudiolab@gmail.com**.
 
-This is beta software for invited testers. Keep backups of your music.
+Please keep backups of your music.
