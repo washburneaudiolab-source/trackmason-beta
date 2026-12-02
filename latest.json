@@ -1,5 +1,5 @@
 {
-  "version": "0.9.22",
-  "download_url": "https://github.com/washburneaudiolab-source/trackmason-beta/releases/tag/v0.9.22",
-  "notes": "Chords change right on time: every chord used to start a few hundredths of a second late, so chord detection is a little more accurate on every kind of song. Fewer false key changes: jazz turns and borrowed chords in the middle of a song are no longer reported as key changes, while a last chorus or tag up a step still is."
+  "version": "0.9.23",
+  "download_url": "https://github.com/washburneaudiolab-source/trackmason-beta/releases/tag/v0.9.23",
+  "notes": "Better chord detection: the chord model was retrained on hundreds more songs, including soul, jazz and gospel with singing, so more chords come out right, especially in songs with a vocal. Your songs are checked again once, so their chords pick up the new model."
 }
